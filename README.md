@@ -1,3 +1,5 @@
-# Flow-DR
+# FlowDR
 
-The source code will be released publicly once the paper is available online.
+```bash
+python train.py flowdr --core /path/to/Flow-DR --dataset Gdataset
+```

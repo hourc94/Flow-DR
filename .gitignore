@@ -1,0 +1,8 @@
+__pycache__/
+/.venv/
+/data/
+/runs/
+/Flow-DR/
+*.pt
+*.pth
+*.npz
